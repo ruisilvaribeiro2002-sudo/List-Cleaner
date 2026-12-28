@@ -1,0 +1,41 @@
+week,firm,country,email,signal,website
+2026-11-02,Alder & Finch Solicitors,UK,info@alderandfinchsolicitors.example,displacement,alderandfinchsolicitors.example
+2026-11-02,Brackenridge Law LLP,UK,info@brackenridgelawllp.example,displacement,brackenridgelawllp.example
+2026-11-02,Calloway Family Law,UK,info@callowayfamilylaw.example,displacement,callowayfamilylaw.example
+2026-11-02,Dunmore Legal Ltd,UK,,displacement,dunmorelegalltd.example
+2026-11-02,Eastgate Conveyancing,US,info@eastgateconveyancing.example,displacement,eastgateconveyancing.example
+2026-11-02,Fairholm Solicitors LLP,UK,info@fairholmsolicitorsllp.example,displacement,fairholmsolicitorsllp.example
+2026-11-02,Greystone Injury Law,UK,info@greystoneinjurylaw.example,missed-call,greystoneinjurylaw.example
+2026-11-02,Harcourt Wills & Probate,UK,info@harcourtwillsandprobate.example,displacement,harcourtwillsandprobate.example
+2026-11-02,Ivybridge Legal,UK,info@ivybridgelegal.example,missed-call,ivybridgelegal.example
+2026-11-02,Juniper Lane Law Ltd,UK,info@juniperlanelawltd.example,displacement,juniperlanelawltd.example
+2026-11-02,Kestrel Employment Law,UK,info@kestrelemploymentlaw.example,displacement,kestrelemploymentlaw.example
+2026-11-02,Larkfield Solicitors,US,info@larkfieldsolicitors.example,missed-call,larkfieldsolicitors.example
+2026-11-09,Ivybridge Legal,UK,info@ivybridgelegal.example,displacement,https://www.ivybridgelegal.example/
+2026-11-09,JUNIPER LANE LAW LTD,UK,info@juniperlanelawltd.example,displacement,JUNIPERLANELAWLTD.EXAMPLE
+2026-11-09,Kestrel Employment Law,UK,info@kestrelemploymentlaw.example,displacement,kestrelemploymentlaw.example
+2026-11-09,Larkfield Solicitors,US,info@larkfieldsolicitors.example,displacement,https://www.larkfieldsolicitors.example/
+2026-11-09,Marlowe & Pike LLP,UK,info@marloweandpikellp.example,missed-call,marloweandpikellp.example
+2026-11-09,Northcote Family Law,UK,info@northcotefamilylaw.example,displacement,northcotefamilylaw.example
+2026-11-09,Oakhurst Legal Ltd,US,info@oakhurstlegalltd.example,missed-call,oakhurstlegalltd.example
+2026-11-09,Pemberley Conveyancing,US,info@pemberleyconveyancing.example,displacement,pemberleyconveyancing.example
+2026-11-09,Quayside Solicitors LLP,UK,info@quaysidesolicitorsllp.example,displacement,quaysidesolicitorsllp.example
+2026-11-09,Redfern Injury Lawyers,UK,info@redferninjurylawyers.example,displacement,redferninjurylawyers.example
+2026-11-09,Silverbrook Law,US,info@silverbrooklaw.example,displacement,silverbrooklaw.example
+2026-11-09,Thornbury Legal Ltd,US,info@thornburylegalltd.example,displacement,thornburylegalltd.example
+2026-11-16,EASTGATE CONVEYANCING,US,info@eastgateconveyancing.example,displacement,EASTGATECONVEYANCING.EXAMPLE
+2026-11-16,Fairholm Solicitors LLP,UK,info@fairholmsolicitorsllp.example,missed-call,fairholmsolicitorsllp.example
+2026-11-16,Kestrel Employment Law,UK,info@kestrelemploymentlaw.example,missed-call,https://www.kestrelemploymentlaw.example/
+2026-11-16,LARKFIELD SOLICITORS,US,info@larkfieldsolicitors.example,missed-call,LARKFIELDSOLICITORS.EXAMPLE
+2026-11-16,Marlowe & Pike LLP,UK,info@marloweandpikellp.example,missed-call,marloweandpikellp.example
+2026-11-16,Northcote Family Law,UK,info@northcotefamilylaw.example,missed-call,https://www.northcotefamilylaw.example/
+2026-11-16,Umberton Solicitors,UK,info@umbertonsolicitors.example,missed-call,umbertonsolicitors.example
+2026-11-16,Vale & Co LLP,UK,info@valeandpartners.example,displacement,valeandcollp.example
+2026-11-16,Westmere Family Law,US,info@westmerefamilylaw.example,displacement,westmerefamilylaw.example
+2026-11-16,Yarrow Estate Planning,UK,info@yarrowestateplanning.example,missed-call,yarrowestateplanning.example
+2026-11-16,Zennor Law Ltd,US,info@zennorlawltd.example,missed-call,zennorlawltd.example
+2026-11-16,Ashcombe Legal,UK,info@ashcombelegal.example,missed-call,ashcombelegal.example
+2026-11-16,Birchwood Solicitors LLP,UK,info@birchwoodsolicitorsllp.example,displacement,birchwoodsolicitorsllp.example
+2026-11-16,Copperfield Law,UK,,missed-call,copperfieldlaw.example
+2026-11-16,Drayton Injury Law,UK,info@draytoninjurylaw.example,missed-call,draytoninjurylaw.example
+2026-11-16,SILVERBROOK LAW,US,info@silverbrooklaw.example,displacement,SILVERBROOKLAW.EXAMPLE
